@@ -117,6 +117,7 @@
 | --- | --- |
 | [Paddle](https://www.paddle.com/) |  支持中国大陆身份信息注册和提现 |
 | [Stripe](https://stripe.com/) | 需要企业资质  |
+| [asc606-revrec-waterfall-cli](https://github.com/hanzili/asc606-revrec-waterfall-cli) | 开源零依赖离线 Node.js CLI，用于 SaaS ASC 606 / IFRS 15 递延收入瀑布流、RPO/cRPO、Step-4 SSP 分摊与 QBO/Xero/NetSuite 凭证导出（MIT） |
 
 ### 邮件
 
