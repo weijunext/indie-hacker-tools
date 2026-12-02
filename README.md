@@ -243,6 +243,7 @@
 | [Product Hunt](https://www.producthunt.com/) | 新产品主打阵地，发布后其他导航站会来爬取，首选发布地。Product Hunt 助手：[PHCopilot.AI](https://PHCopilot.AI)  |
 | [Hacker News](https://news.ycombinator.com/) | 发布注意要写软文，否则容易被删帖 |
 | [PoweredByAI](https://poweredbyai.app/) | 免费提交产品 |
+| [BotsTest](https://botstest.com/) | 机器人与具身智能资源目录，可[免费提交 Community 收录](https://botstest.com/submit/)。适合已公开的机器人产品、开发工具及相关资源。 |
 | [Pinterest](https://www.pinterest.com) | 发布视频频道也会被Google收录（免费）|
 
 ## 字体
