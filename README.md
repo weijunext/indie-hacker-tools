@@ -98,6 +98,7 @@
 | [vx.dev](https://github.com/Yuyz0112/vx.dev) | Text to UI, v0.dev的开源替代品 |
 | [https://framer.com/](https://framer.com/) | 一个设计你的网站的网站，framer-motion就是他们的 |
 | [usegalileo](https://www.usegalileo.ai/) | Text to UI, 免费用户有 200 Credits |
+| [Kite](https://kite.new) | AI 设计画布，Claude、Cursor、Codex 等 agent 通过 MCP 直接画出可编辑图层，可复制为 HTML/React/Tailwind；免费版不限协作者、3 个文件 |
 
 
 ### 登录鉴权
