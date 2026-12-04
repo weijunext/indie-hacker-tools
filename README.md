@@ -117,6 +117,7 @@
 | --- | --- |
 | [Paddle](https://www.paddle.com/) |  支持中国大陆身份信息注册和提现 |
 | [Stripe](https://stripe.com/) | 需要企业资质  |
+| [LLCformation.cc](https://llcformation.cc/zh/meiguo-llc-zhuce-feiyong?utm_source=github&utm_medium=awesome&utm_campaign=weijunext-indie-hacker-tools) | 对比美国 50 州 LLC 注册与年审官费、无 SSN 申请 EIN 及 21 家代办机构 5 年总成本，方便开通 Stripe |
 
 ### 邮件
 
