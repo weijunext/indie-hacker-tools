@@ -117,6 +117,7 @@
 | --- | --- |
 | [Paddle](https://www.paddle.com/) |  支持中国大陆身份信息注册和提现 |
 | [Stripe](https://stripe.com/) | 需要企业资质  |
+| [IMBA Wallet](https://imbawallet.com/) | 支持 USDT 充值的虚拟 Visa/Mastercard 卡（Apple Pay/Google Pay）、全球旅行 eSIM 与 B2B Ed25519 API/MCP |
 
 ### 邮件
 
