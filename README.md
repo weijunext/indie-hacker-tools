@@ -133,6 +133,7 @@
 | [Google Analytics](https://analytics.google.com/analytics/web/) | |
 | [Plausible]( https://plausible.io) | |
 | [Umami](https://umami.is/)| 开源可自部署 |
+| [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) | 欧盟托管，默认无 Cookie，支持自定义事件和转化目标。免费套餐支持 1 个网站，每月共 10,000 次页面浏览和事件。 |
 | [Clarity](https://clarity.microsoft.com/) | 微软出的分析工具 |
 | [AITDK Extension](https://aitdk.com/extension/) 🌟 | Chrome 插件。网站 SEO 分析工具 |
 
