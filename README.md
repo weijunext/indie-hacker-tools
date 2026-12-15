@@ -125,6 +125,7 @@
 | [Resend](https://resend.com/) |   |
 | [Nodemailer](https://github.com/nodemailer/nodemailer) |  |
 | [React Mail](https://react.email/) |  |
+| [Autotouch AI](https://www.autotouch.ai/) | AI 驱动的 B2B 销售触达与客户开发平台，支持客户调研、邮箱与手机号补全、多渠道邮件序列及 REST API / MCP 接入 |
 
 ### 网站分析
 
