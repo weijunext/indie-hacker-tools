@@ -253,6 +253,9 @@
 | [免费【英文】字体](https://www.freefaces.gallery/) | 免费可商用【英文】字体 |
 
 ## 终端
+| [Cockpit](https://yorben.me/cockpit/) | 免费的每日仪表盘（Mac 和 Windows）：日历、Notion 任务、需要回复的邮件和正在播放的音乐集中在一个窗口里，围绕 24 小时表盘 |
+| [Tape](https://github.com/Yvsleyen00941/Tape) | 原生 macOS 股票加密行情工具，常驻 Dock 旁角落 |
+| [Rime](https://github.com/Yvsleyen00941/Rime) | 专注学习的 macOS PDF 阅读器：页面以外的一切都结成磨砂冰，高亮和笔记保存为标准 PDF 注释 |
 
 | 平台 | 备注 |
 | --- | --- |
