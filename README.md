@@ -135,10 +135,12 @@
 | [Umami](https://umami.is/)| 开源可自部署 |
 | [Clarity](https://clarity.microsoft.com/) | 微软出的分析工具 |
 | [AITDK Extension](https://aitdk.com/extension/) 🌟 | Chrome 插件。网站 SEO 分析工具 |
+| [TGPer Ads](https://tgads.icu/tools/telegram-ads-audit) | Telegram 广告投放前自查工具（独立第三方，非 Telegram 官方） |
 
 ### 在线客服和反馈服务
 
 | 技术栈 | 备注 |
+
 | --- | --- |
 | [Tawk](https://tawk.to/) | 在线客服，中国地区可注册  |
 | [腾讯兔小巢](https://txc.qq.com/) | 产品反馈平台，面向国内提供服务可使用 |
