@@ -218,6 +218,7 @@
 | --- | --- |
 | [focusee](https://gemoo.com/focusee/) | |
 | [Screen Studio](https://www.screen.studio) | |
+| [ScreenGlow](https://shuxiutech.com) | 100% 浏览器本地处理的免费录屏美化工具，支持自动缩放、隐私打码、去静音与 4K MP4/GIF 导出，适合制作产品演示 |
 | [OBS Studio](https://obsproject.com/) | 开源、windows、mac、linux |
 
 ### 短链
