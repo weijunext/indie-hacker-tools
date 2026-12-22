@@ -89,6 +89,7 @@
 | [Framer Motion](https://www.framer.com/motion/) | 动效库 |
 | [Responsive Viewer](https://responsiveviewer.org/)  | chrome 插件。可以一键验证多端响应式布局状态 |
 | [Aceternity UI](https://ui.aceternity.com/) | 具有现代科技感的UI库 |
+| [Shadcnblocks](https://www.shadcnblocks.com) | 基于 shadcn/ui、React 和 Tailwind CSS 的区块、组件和页面模板，有免费和付费内容 |
 
 ### 原型设计
 
