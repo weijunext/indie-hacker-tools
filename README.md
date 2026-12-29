@@ -258,3 +258,9 @@
 | --- | --- |
 | [Warp](https://www.warp.dev/) |搭载AI的智能终端(目前只支持MacOs、Linux，Windows coming soon) |
 
+## 跨境电商与财税合规
+
+| 工具 | 备注 |
+| --- | --- |
+| [Amazon EU/UK VAT Invoice Auditor](https://amazon-vat.metamirror.club/) | Chrome 插件 + 离线 Python CLI（[v1.1.4 Release](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4)）：欧英跨国 FBA 移库（`FC_TRANSFER`）视同销售 VIES/ZM 核验、欧盟 OSS €10k/法国 DGFiP `FEC` 预检及仓损赔偿免税剥离，[Chrome 商店](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg) |
+| [Coupang 韩国财税对账助手](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb) | Chrome 插件 + 离线 Python CLI（[v1.3.2 Release](https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2)）：韩国 Coupang `로켓그로스`（Rocket Growth）仓储/退货销毁税票进项抵扣与海关进口税票（`수입세금계산서`）轧差、1.04 亿简转一税制切换预检 |
