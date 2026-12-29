@@ -238,6 +238,8 @@
 
 ## 产品发布提交
 
+- [RankInPublic](https://rankinpublic.xyz/agents)：DR 55 独立开发者产品发布与排行榜，免费提交，支持零认证 Agent API (`POST /api/agent/submit`) 与远程 MCP (`https://rankinpublic.xyz/api/mcp`)，加徽章或社媒提及即可免费解锁永久 dofollow 外链。
+
 | 平台 | 备注 |
 | --- | --- |
 | [Product Hunt](https://www.producthunt.com/) | 新产品主打阵地，发布后其他导航站会来爬取，首选发布地。Product Hunt 助手：[PHCopilot.AI](https://PHCopilot.AI)  |
