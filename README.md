@@ -211,6 +211,7 @@
 | [tiny-img](https://tiny-img.com/webp/) | PNG、JPG 压缩并转 WEBP |
 | [video-to-gif](https://ezgif.com/video-to-gif) | 视频转 GIF|
 | [OG Image Generator](https://myogimage.com/) | 免费 OG Image 生成器|
+| [APEXER 免费图视预检工具（免登录）](https://apexerai.com/free-tools) | 7 款纯浏览器本地运行的电商商品图与视频上架前自检工具（零上传，含白底占比、1–10 图批量纯白补边 ZIP、长图避字切图、XMP/ICC/EXIF 只读检查与 9:16 视频安全区预览），配套 MIT 开源清单仓。 |
 
 ### 录屏
 
